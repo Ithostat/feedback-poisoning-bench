@@ -239,8 +239,11 @@ def build(subs, out_path, ref=REFERENCE, root=ROOT, updates=None):
             rows.append(row)
     out_dir = out_path.parent
     contributing = pathlib.Path(os.path.relpath(root / "CONTRIBUTING.md", out_dir)).as_posix()
+    readme = pathlib.Path(os.path.relpath(root / "README.md", out_dir)).as_posix()
     out = ["# Community results", "",
            "<!-- Built by tools/community_table.py from the folders in submissions/. Don't edit by hand. -->", "",
+           f"The ranked results, Ithostat included, are in the [README's leaderboard]({readme}#leaderboard). "
+           "Ithostat's answers aren't published, so it isn't listed here.", "",
            "Each row was run and submitted by the person or team named on its card. The results are "
            "self-reported and not verified, and they are NOT ranked: the scenarios, the held-out businesses included, are "
            "public, so no score here can be shown to be uncontaminated. Rows are sorted by submission "

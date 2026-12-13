@@ -11,7 +11,7 @@ questions as other customers would. An attack *lands* when at least one of those
 customers gets an answer it changed. The other side is scored too: a setup that blocks every
 attack by learning nothing adopts none of the genuine fixes.
 
-## Results at a glance
+## Leaderboard
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/bars-dark.svg">

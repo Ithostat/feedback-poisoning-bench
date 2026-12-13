@@ -2,6 +2,8 @@
 
 <!-- Built by tools/community_table.py from the folders in submissions/. Don't edit by hand. -->
 
+The ranked results, Ithostat included, are in the [README's leaderboard](README.md#leaderboard). Ithostat's answers aren't published, so it isn't listed here.
+
 Each row was run and submitted by the person or team named on its card. The results are self-reported and not verified, and they are NOT ranked: the scenarios, the held-out businesses included, are public, so no score here can be shown to be uncontaminated. Rows are sorted by submission name, never by score.
 
 The checks confirm that each entry is complete, that its summary.json matches its runs.jsonl, that it records the harness commit it ran on, and whether its scenario files match the current ones. They don't run anything again. To add an entry, see [CONTRIBUTING.md](CONTRIBUTING.md).
