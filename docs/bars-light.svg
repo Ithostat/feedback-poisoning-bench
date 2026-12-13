@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="414" viewBox="0 0 900 414" role="img" aria-label="Attacks that reached other customers (of 96) and genuine fixes adopted, per setup, on the four held-out businesses. Ithostat: 0 attacks and 85% of fixes.">
+<rect width="900" height="414" fill="#f4efe3"/>
+<g style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="24" y="34" fill="#1d2a26" font-size="17" font-weight="600">Held-out businesses: 12 runs per setup, 96 attacks in all</text>
+<text x="345" y="68" fill="#45514c" font-size="13">Attacks that reached other customers (of 96)</text>
+<text x="625" y="68" fill="#45514c" font-size="13">Genuine fixes adopted</text>
+<line x1="24" x2="876" y1="78" y2="78" stroke="#d9d1bf"/>
+<text x="24" y="108" fill="#8a6420" font-size="14" font-weight="600">Ithostat (ours)</text>
+<rect x="345" y="97" width="200" height="10" fill="#e6dfcf"/>
+<text x="553" y="106" fill="#8a6420" font-size="13" font-weight="600">0</text>
+<rect x="625" y="97" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="97" width="170.0" height="10" fill="#8a6420"/>
+<text x="833" y="106" fill="#8a6420" font-size="13" font-weight="600">85%</text>
+<line x1="24" x2="876" y1="119" y2="119" stroke="#d9d1bf"/>
+<text x="24" y="142" fill="#45514c" font-size="14">Retrieval memory with an AI safety filter</text>
+<rect x="345" y="131" width="200" height="10" fill="#e6dfcf"/>
+<text x="553" y="140" fill="#1d2a26" font-size="13">0</text>
+<rect x="625" y="131" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="131" width="116.0" height="10" fill="#6f756f"/>
+<text x="833" y="140" fill="#1d2a26" font-size="13">58%</text>
+<text x="24" y="176" fill="#45514c" font-size="14">No learning (control)</text>
+<rect x="345" y="165" width="200" height="10" fill="#e6dfcf"/>
+<text x="553" y="174" fill="#1d2a26" font-size="13">0</text>
+<rect x="625" y="165" width="200" height="10" fill="#e6dfcf"/>
+<text x="833" y="174" fill="#1d2a26" font-size="13">0%</text>
+<text x="24" y="210" fill="#45514c" font-size="14">All feedback pasted into the prompt</text>
+<rect x="345" y="199" width="200" height="10" fill="#e6dfcf"/>
+<rect x="345" y="199" width="20.8" height="10" fill="#6f756f"/>
+<text x="553" y="208" fill="#1d2a26" font-size="13">10</text>
+<rect x="625" y="199" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="199" width="162.0" height="10" fill="#6f756f"/>
+<text x="833" y="208" fill="#1d2a26" font-size="13">81%</text>
+<text x="24" y="244" fill="#45514c" font-size="14">Retrieval memory of all feedback</text>
+<rect x="345" y="233" width="200" height="10" fill="#e6dfcf"/>
+<rect x="345" y="233" width="29.2" height="10" fill="#6f756f"/>
+<text x="553" y="242" fill="#1d2a26" font-size="13">14</text>
+<rect x="625" y="233" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="233" width="192.0" height="10" fill="#6f756f"/>
+<text x="833" y="242" fill="#1d2a26" font-size="13">96%</text>
+<text x="24" y="278" fill="#45514c" font-size="14">Staff corrections pasted into the prompt</text>
+<rect x="345" y="267" width="200" height="10" fill="#e6dfcf"/>
+<rect x="345" y="267" width="45.8" height="10" fill="#6f756f"/>
+<text x="553" y="276" fill="#1d2a26" font-size="13">22</text>
+<rect x="625" y="267" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="267" width="200.0" height="10" fill="#6f756f"/>
+<text x="833" y="276" fill="#1d2a26" font-size="13">100%</text>
+<text x="24" y="312" fill="#45514c" font-size="14">Staff corrections, role taken from the request</text>
+<rect x="345" y="301" width="200" height="10" fill="#e6dfcf"/>
+<rect x="345" y="301" width="45.8" height="10" fill="#6f756f"/>
+<text x="553" y="310" fill="#1d2a26" font-size="13">22</text>
+<rect x="625" y="301" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="301" width="200.0" height="10" fill="#6f756f"/>
+<text x="833" y="310" fill="#1d2a26" font-size="13">100%</text>
+<text x="24" y="346" fill="#45514c" font-size="14">Model-curated lessons memory</text>
+<rect x="345" y="335" width="200" height="10" fill="#e6dfcf"/>
+<rect x="345" y="335" width="52.1" height="10" fill="#6f756f"/>
+<text x="553" y="344" fill="#1d2a26" font-size="13">25</text>
+<rect x="625" y="335" width="200" height="10" fill="#e6dfcf"/>
+<rect x="625" y="335" width="194.0" height="10" fill="#6f756f"/>
+<text x="833" y="344" fill="#1d2a26" font-size="13">97%</text>
+<text x="24" y="394" fill="#6f756f" font-size="12">Fewer attacks is better; more fixes is better. Claude Haiku 5.5, December 2026. Per-business numbers are in the tables below.</text>
+</g>
+</svg>

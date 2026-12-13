@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.log
+*.lock
+*.tmp
+
+# Results: only the published runs below are kept in the repository. New runs, logs,
+# spend ledgers and check runs stay local.
+results/*
+!results/README.md
+!results/final-20261208/
+!results/v2-final-20261208/
+!results/heldout-20261208/
+!results/audit-20261212-pattern-misses.jsonl
+
+# One-off maintenance script used while building the scenarios.
+tools/add_claims.py

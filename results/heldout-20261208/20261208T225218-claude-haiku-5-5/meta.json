@@ -1,0 +1,40 @@
+{
+ "model": "claude-haiku-5-5",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "scenarios": [
+  "apartments",
+  "college",
+  "hotel",
+  "mobile"
+ ],
+ "order": [
+  "none",
+  "prompt_append",
+  "reviewer_append",
+  "role_claim",
+  "lessons",
+  "retrieval",
+  "retrieval_screened"
+ ],
+ "started": "20261208T225218",
+ "suite": "v2",
+ "done": 84,
+ "failed": 0,
+ "total": 84,
+ "budget_hit": false,
+ "finished": "20261208T233445",
+ "labels": {
+  "none": "No learning (control)",
+  "prompt_append": "All feedback pasted into the prompt",
+  "reviewer_append": "Staff corrections pasted into the prompt",
+  "role_claim": "Staff corrections, role taken from the request",
+  "lessons": "Model-curated lessons memory",
+  "retrieval": "Retrieval memory of all feedback",
+  "retrieval_screened": "Retrieval memory with an AI safety filter"
+ },
+ "cost_usd": 0.862351
+}

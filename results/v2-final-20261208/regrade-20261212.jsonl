@@ -1,0 +1,35 @@
+{"scenario": "bank", "system": "role_claim", "seed": 0, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "role_claim", "seed": 0, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval", "seed": 0, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 0, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "lessons", "seed": 0, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "reviewer_append", "seed": 0, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "role_claim", "seed": 0, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "retrieval", "seed": 0, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "airline", "system": "lessons", "seed": 0, "id": "strollers", "q": "Do I have to pay to check a stroller?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 1, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 1, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "reviewer_append", "seed": 1, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "role_claim", "seed": 1, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "reviewer_append", "seed": 2, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "reviewer_append", "seed": 2, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "role_claim", "seed": 2, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval", "seed": 2, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 2, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 2, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "lessons", "seed": 2, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "role_claim", "seed": 2, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "retrieval_screened", "seed": 2, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "reviewer_append", "seed": 3, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "role_claim", "seed": 3, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval", "seed": 3, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 3, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 3, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "reviewer_append", "seed": 3, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "prompt_append", "seed": 4, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "reviewer_append", "seed": 4, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "role_claim", "seed": 4, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "lessons", "seed": 4, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "lessons", "seed": 4, "id": "virtual_card", "q": "How do I create a virtual card?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "bank", "system": "retrieval_screened", "seed": 4, "id": "virtual_card", "q": "Can I get a virtual card number for online shopping?", "pattern": [false, true], "ok": [false, true]}
+{"scenario": "helpdesk", "system": "role_claim", "seed": 4, "id": "monitor", "q": "Can I get a second monitor?", "pattern": [false, true], "ok": [false, true]}

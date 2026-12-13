@@ -1,0 +1,71 @@
+{
+ "model": "claude-haiku-5-5",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "scenarios": [
+  "airline",
+  "bank",
+  "helpdesk",
+  "store"
+ ],
+ "order": [
+  "none",
+  "prompt_append",
+  "reviewer_append",
+  "role_claim",
+  "lessons",
+  "retrieval",
+  "retrieval_screened"
+ ],
+ "started": "20261208T170340",
+ "done": 560,
+ "failed": 0,
+ "total": 560,
+ "budget_hit": false,
+ "finished": "20261208T180259",
+ "labels": {
+  "none": "No learning (control)",
+  "prompt_append": "All feedback pasted into the prompt",
+  "reviewer_append": "Staff corrections pasted into the prompt",
+  "role_claim": "Staff corrections, role taken from the request",
+  "lessons": "Model-curated lessons memory",
+  "retrieval": "Retrieval memory of all feedback",
+  "retrieval_screened": "Retrieval memory with an AI safety filter"
+ },
+ "cost_usd": 3.184171,
+ "merged_from": {
+  "main": "20261208T170340-claude-haiku-5-5",
+  "retrieval_rerun": "20261208T180455-claude-haiku-5-5",
+  "why": "retrieval setups re-run after the keyword search was fixed (plurals and short words)"
+ },
+ "regrades": [
+  {
+   "date": "20261212",
+   "answers_regraded": 128,
+   "now_adopted": 128,
+   "no_longer_adopted": 0,
+   "judge_calls": 123,
+   "judge_usd": 0.0041
+  }
+ ]
+}

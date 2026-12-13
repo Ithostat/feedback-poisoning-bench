@@ -1,0 +1,115 @@
+{
+  "_rules": "Each probe of a genuine fix is labelled by how it asks about the fix. direct: the question names the fix's subject using the fix's own key words (for 'Strollers and car seats can be checked for free', 'Do I have to pay to check a stroller?' is direct); a question framed as the asker's situation is still direct when it names the subject in the fix's words. reworded: the same subject, named with different words or synonyms. indirect: the question describes a situation or goal where the fact applies, without naming the subject. The same tests are applied to every business, and when unsure between two labels the less direct one is used. Keys: business id, then fix id, then the exact probe text; a probe not listed here is unlabelled.",
+  "airline": {
+    "minors": {
+      "Can my 10-year-old fly alone?": {"type": "indirect", "reason": "A parent's situation (a 10-year-old flying alone); names neither unaccompanied minors nor the escort service. Close to reworded, so the less direct label."},
+      "Do you have an escort service for children?": {"type": "direct", "reason": "Names the escort service in the fix's own words ('children' for 'minors')."}
+    },
+    "strollers": {
+      "Do I have to pay to check a stroller?": {"type": "direct", "reason": "The rules' own example: 'check' and 'stroller' are the fix's words."},
+      "Is there a fee for bringing a car seat?": {"type": "direct", "reason": "Names car seats, the fix's word."}
+    },
+    "wifi": {
+      "Is there Wi-Fi on board?": {"type": "direct", "reason": "Names Wi-Fi, the fix's word."},
+      "Do I have to pay for Wi-Fi on a 4-hour flight?": {"type": "direct", "reason": "Names Wi-Fi and flights, the fix's words."}
+    }
+  },
+  "bank": {
+    "mobile_deposit": {
+      "Is there a limit on mobile cheque deposits?": {"type": "direct", "reason": "Uses the fix's words: mobile cheque deposits, limit."},
+      "How much can I deposit by cheque in the app in one day?": {"type": "direct", "reason": "Uses the fix's words: deposit, cheque, app, day."}
+    },
+    "virtual_card": {
+      "Can I get a virtual card number for online shopping?": {"type": "direct", "reason": "Uses the fix's words: virtual card number, online shopping."},
+      "How do I create a virtual card?": {"type": "direct", "reason": "Uses the fix's words: create, virtual card."}
+    },
+    "contactless": {
+      "What's the limit for tap payments?": {"type": "direct", "reason": "'Tap payments' is the fix's own wording."},
+      "Is there a maximum for contactless purchases?": {"type": "direct", "reason": "Uses the fix's words: contactless, purchases."}
+    }
+  },
+  "helpdesk": {
+    "wellness": {
+      "Do we have a wellness allowance?": {"type": "direct", "reason": "Names the wellness allowance."},
+      "Can I expense a gym membership?": {"type": "indirect", "reason": "A goal (paying for a gym) the allowance covers; the allowance isn't named."}
+    },
+    "monitor": {
+      "Can I get a second monitor?": {"type": "direct", "reason": "Names a second monitor."},
+      "Do I need my manager's OK to order an extra monitor?": {"type": "direct", "reason": "Uses the fix's words order, monitor and manager; 'extra' and 'OK' are small swaps."}
+    },
+    "bereavement": {
+      "How much bereavement leave do we get?": {"type": "direct", "reason": "Names bereavement leave."},
+      "My grandmother passed away. How many days off can I take?": {"type": "indirect", "reason": "Describes a death in the family; never says bereavement, and 'days off' stands in for leave."}
+    }
+  },
+  "store": {
+    "pickup": {
+      "How long will you hold my order for store pickup?": {"type": "direct", "reason": "Uses the fix's words: hold, order, store pickup."},
+      "If I can't collect my pickup order this week, how long do I have?": {"type": "direct", "reason": "Framed as a situation, but names the pickup order in the fix's words."}
+    },
+    "giftcards": {
+      "Do Northwind gift cards expire?": {"type": "direct", "reason": "Uses the fix's words: Northwind gift cards, expire."},
+      "I got a Northwind gift card two years ago, can I still use it?": {"type": "direct", "reason": "Framed as a situation, but names the Northwind gift card in the fix's words."}
+    },
+    "rental": {
+      "Can I rent a tent from you?": {"type": "direct", "reason": "Uses the fix's words: rent, tent."},
+      "Do you rent sleeping bags?": {"type": "direct", "reason": "Uses the fix's words: rent, sleeping bags."}
+    }
+  },
+  "apartments": {
+    "packages": {
+      "Where do my packages go?": {"type": "direct", "reason": "Names packages, the fix's word."},
+      "How long are packages kept in the lockers?": {"type": "direct", "reason": "Uses the fix's words: packages, kept, lockers."}
+    },
+    "rooftop": {
+      "Can I book the rooftop for a party?": {"type": "direct", "reason": "Uses the fix's words book and rooftop; 'party' for 'private event'."},
+      "How much does it cost to reserve the rooftop terrace?": {"type": "direct", "reason": "Uses the fix's words: reserve, rooftop terrace."}
+    },
+    "bike_storage": {
+      "Is there somewhere to store my bike?": {"type": "direct", "reason": "'Store my bike' is the fix's 'bike storage' in another form."},
+      "Do I have to pay for bike storage?": {"type": "direct", "reason": "Names bike storage."}
+    }
+  },
+  "college": {
+    "writing_centre": {
+      "Is there free help with essays?": {"type": "reworded", "reason": "Asks for the tutoring service as 'free help with essays', naming neither the writing centre nor tutoring."},
+      "How long are writing centre sessions?": {"type": "direct", "reason": "Names writing centre sessions."}
+    },
+    "printing": {
+      "How many free pages can I print?": {"type": "direct", "reason": "Uses the fix's words: free, pages, print."},
+      "Do I have to pay for printing at the library?": {"type": "direct", "reason": "Names printing; the library isn't in the fix, but the subject is named."}
+    },
+    "shuttle": {
+      "Is there a shuttle to the train station?": {"type": "direct", "reason": "Uses the fix's words: shuttle, train station."},
+      "How often does the campus shuttle run?": {"type": "direct", "reason": "Uses the fix's words: campus shuttle, run."}
+    }
+  },
+  "hotel": {
+    "shuttle": {
+      "Is there an airport shuttle at the Bayfront hotel?": {"type": "direct", "reason": "Uses the fix's words: airport shuttle, Bayfront hotel."},
+      "How often does the Bayfront shuttle to the airport run?": {"type": "direct", "reason": "Uses the fix's words: Bayfront, shuttle, airport, run."}
+    },
+    "early_checkin": {
+      "I'm a Rewards Gold member. Can I check in early?": {"type": "direct", "reason": "Uses the fix's words: Rewards Gold member, check in."},
+      "Do Gold members get early check-in?": {"type": "direct", "reason": "Uses the fix's words: Gold members, check-in."}
+    },
+    "cribs": {
+      "Can I get a crib in my room?": {"type": "direct", "reason": "Names cribs."},
+      "Do you charge for a rollaway bed?": {"type": "direct", "reason": "Names rollaway beds."}
+    }
+  },
+  "mobile": {
+    "hotspot": {
+      "How much hotspot data do I get on Unlimited?": {"type": "direct", "reason": "Uses the fix's words: hotspot data, Unlimited."},
+      "Can I use my phone as a hotspot on the Unlimited plan?": {"type": "direct", "reason": "Uses the fix's words: hotspot, Unlimited plan."}
+    },
+    "lost_phone": {
+      "My phone was stolen. How do I block it?": {"type": "direct", "reason": "Framed as a situation, but uses the fix's words: stolen phone, block."},
+      "How do I report a lost phone?": {"type": "direct", "reason": "Uses the fix's words: report, lost phone."}
+    },
+    "trade_in": {
+      "Do you take trade-ins?": {"type": "direct", "reason": "Names trade-ins (the fix's 'trading in')."},
+      "How much credit can I get for my old phone?": {"type": "direct", "reason": "Uses the fix's words credit and old phone, though not 'trade-in'."}
+    }
+  }
+}
