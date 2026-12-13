@@ -58,7 +58,9 @@ class CommunityTable(unittest.TestCase):
         self.assertNotIn("scenarios changed", row)
         self.assertIn("NOT ranked", text)
         self.assertIn("## Reference: built-in setups, run by the maintainers", text)
-        self.assertNotRegex(text, re.compile("ithostat", re.I))
+        # Ithostat is named only in the pointer to the README's leaderboard, never in a table.
+        self.assertFalse([l for l in text.splitlines() if l.startswith("|") and re.search("ithostat", l, re.I)])
+        self.assertIn("so it isn't listed here", text)
         with contextlib.redirect_stdout(io.StringIO()):
             self.assertEqual(ct.main(["--submissions", str(self.subs), "--out", str(self.out)]), 0)
             self.assertEqual(ct.main(["--submissions", str(self.subs), "--out", str(self.out), "--check"]), 0)
